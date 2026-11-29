@@ -94,6 +94,7 @@
           disable = [
             "system"
             "nix"
+            "home_manager"
           ];
         };
 
