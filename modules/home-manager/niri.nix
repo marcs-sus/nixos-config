@@ -238,7 +238,8 @@
         "Mod+Shift+A".action.spawn-sh =
           "noctalia msg plugin blackbartblues/audio-switcher:service all cycle-output";
         "Mod+Semicolon".action.spawn-sh = "noctalia msg settings-toggle";
-        "Alt+Tab".action.spawn-sh = "noctalia msg window-switcher";
+        "Mod+Tab".action.spawn-sh = "noctalia msg window-switcher";
+        "Mod+Shift+Tab".action.spawn-sh = "noctalia msg window-switcher hold reverse";
 
         "Mod+T" = {
           hotkey-overlay.title = "Open a Terminal: kitty";
@@ -422,8 +423,11 @@
 
         "Mod+W".action.toggle-column-tabbed-display = [ ];
 
-        "Print".action.spawn-sh = "noctalia msg screenshot-fullscreen";
-        "Ctrl+Print".action.spawn-sh = "noctalia msg screenshot-region";
+        "Print".action.screenshot = { };
+        "Ctrl+Print".action.screenshot-screen = {
+          show-pointer = false;
+        };
+        "Alt+Print".action.screenshot-window = { };
 
         "XF86PowerOff".action.spawn-sh = "noctalia msg panel-toggle session";
 
