@@ -29,11 +29,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # Niri
-    niri = {
-      url = "github:epireyn/niri-flake";
-    };
-
     # Noctalia
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
