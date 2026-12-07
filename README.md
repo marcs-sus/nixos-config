@@ -4,8 +4,7 @@ My NixOS configuration with Flake and Home Manager
 
 # Flake structure
 
-```bash
-nixos-config
+```sh
 ├── flake.lock
 ├── flake.nix
 ├── hosts
@@ -37,7 +36,8 @@ nixos-config
 │       ├── programs.nix
 │       ├── security.nix
 │       ├── services.nix
-│       └── users.nix
+│       ├── users.nix
+│       └── xdg.nix
 ├── README.md
 └── users
     └── marcos
