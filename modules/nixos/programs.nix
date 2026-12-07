@@ -44,6 +44,7 @@
       openFirewall = true;
     };
 
+    niri.enable = true;
     gnupg.agent.enable = true;
     dconf.enable = true;
     nix-ld.enable = true;

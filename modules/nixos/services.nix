@@ -1,17 +1,23 @@
 {
-  lib,
   pkgs,
   ...
 }:
 {
   services = {
-    greetd = {
+    displayManager.noctalia-greeter = {
       enable = true;
-      useTextGreeter = true;
+
+      cursorTheme = {
+        package = pkgs.bibata-cursors;
+        name = "Bibata-Modern-Classic";
+      };
+
       settings = {
-        default_session = {
-          user = "greeter";
-          command = lib.getExe' pkgs.tuigreet "tuigreet";
+        appearance.hide_logo = true;
+        cursor.size = 24;
+        keyboard = {
+          layout = "br-abnt2";
+          numlock = true;
         };
       };
     };
