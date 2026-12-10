@@ -11,8 +11,7 @@
 
   boot = {
     loader = {
-      # systemd-boot.enable = true;
-      systemd-boot.enable = lib.mkForce false;
+      systemd-boot.enable = lib.mkForce false; # Lanzaboote currently replaces the systemd-boot module.
       efi.canTouchEfiVariables = true;
     };
 

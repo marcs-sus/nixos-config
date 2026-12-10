@@ -86,7 +86,7 @@
 
       settings = {
         commands = {
-          "Nix Garbage Collect" = "nix-collect-garbage --delete-older-than 7d";
+          "nh clean" = "nh clean all --keep-since 4d --keep 3";
         };
 
         misc = {

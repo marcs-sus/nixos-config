@@ -5,6 +5,7 @@ My NixOS configuration with Flake and Home Manager
 # Flake structure
 
 ```sh
+~/nixos-config
 ├── flake.lock
 ├── flake.nix
 ├── hosts
