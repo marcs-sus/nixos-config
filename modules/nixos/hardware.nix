@@ -9,9 +9,12 @@
 
   hardware = {
     cpu.amd.updateMicrocode = true;
-    amdgpu.initrd.enable = true;
     xone.enable = true;
-    xpad-noone.enable = false;
+
+    amdgpu = {
+      overdrive.enable = true;
+      initrd.enable = true;
+    };
 
     graphics = {
       enable = true;
