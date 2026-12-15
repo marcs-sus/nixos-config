@@ -1,5 +1,6 @@
 {
   lib,
+  pkgs,
   ...
 }:
 {
@@ -26,6 +27,7 @@
       enable = true;
       settings = {
         General = {
+          ConfigVersion = 2;
           MinimizeAfterUnlock = true;
         };
 
@@ -44,7 +46,19 @@
           TrayIconAppearance = "monochrome-dark";
         };
 
+        PasswordGenerator = {
+          Length = 20;
+          LowerCase = true;
+          SpecialChars = true;
+          UpperCase = true;
+        };
+
         Security = {
+          ClearClipboardTimeout = 15;
+          ClearSearch = true;
+          EnableCopyOnDoubleClick = true;
+          LockDatabaseIdle = true;
+          LockDatabaseIdleSeconds = 1800;
           IconDownloadFallback = true;
         };
 
@@ -74,6 +88,14 @@
         menu_show_online_updater = "true";
         video_fullscreen = "true";
       };
+    };
+
+    chromium = {
+      enable = true;
+      package = pkgs.ungoogled-chromium;
+      extensions = [
+        { id = "cjpalhdlnbpafiamejdnhcphjbkeiagm"; }
+      ];
     };
 
     gh = {
