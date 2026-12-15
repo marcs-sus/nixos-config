@@ -24,6 +24,7 @@ in
 
   programs.zen-browser = {
     enable = true;
+    setAsDefaultBrowser = true;
 
     policies = {
       DisableTelemetry = true;

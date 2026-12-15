@@ -9,7 +9,6 @@
     mission-center
     vesktop
     ferdium
-    brave-origin
     pear-desktop
     vscodium.fhs
     godot-mono
