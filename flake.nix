@@ -43,9 +43,6 @@
         home-manager.follows = "home-manager";
       };
     };
-
-    # Oh My Pi
-    omp.url = "github:can1357/oh-my-pi";
   };
 
   outputs =

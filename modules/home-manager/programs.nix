@@ -5,10 +5,6 @@
   ...
 }:
 {
-  imports = [
-    inputs.omp.homeManagerModules.default
-  ];
-
   programs = {
     kitty = {
       enable = true;
@@ -123,14 +119,6 @@
         };
 
         firmware.upgrade = false;
-      };
-    };
-
-    omp = {
-      enable = true;
-
-      settings = {
-        startup.quiet = true;
       };
     };
 

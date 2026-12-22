@@ -22,6 +22,7 @@
     sbctl
     shellcheck
     xdg-utils
+    openssl
     nixfmt
     nil
     alejandra
