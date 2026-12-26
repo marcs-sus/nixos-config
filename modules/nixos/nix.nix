@@ -16,5 +16,9 @@
 
       auto-optimise-store = true;
     };
+
+    extraOptions = ''
+      !include /var/lib/nix/github-token.conf
+    '';
   };
 }
