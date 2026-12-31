@@ -1,7 +1,4 @@
-{
-  ...
-}:
-{
+_: {
   networking = {
     hostName = "desktop";
 

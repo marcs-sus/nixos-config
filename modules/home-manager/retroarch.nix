@@ -1,7 +1,4 @@
-{
-  ...
-}:
-{
+_: {
   programs.retroarch = {
     enable = true;
     cores = {

@@ -1,7 +1,4 @@
-{
-  ...
-}:
-{
+_: {
   users.users = {
     marcos = {
       isNormalUser = true;

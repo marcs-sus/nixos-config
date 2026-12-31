@@ -1,7 +1,4 @@
-{
-  ...
-}:
-{
+_: {
   programs.topgrade = {
     enable = true;
 

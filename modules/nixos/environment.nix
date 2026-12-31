@@ -1,7 +1,4 @@
-{
-  ...
-}:
-{
+_: {
   environment = {
     pathsToLink = [
       "/share/applications"
